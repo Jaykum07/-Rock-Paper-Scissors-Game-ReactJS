@@ -1,0 +1,220 @@
+.game-container {
+  background-color: #223a5f;
+  min-height: 100vh;
+  color: #ffffff;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Roboto';
+}
+
+/* --- Header Styles --- */
+.header-container {
+  border: 2px solid #ffffff;
+  border-radius: 12px;
+  padding: 15px 25px;
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-text-container {
+  font-family: 'roboto';
+}
+
+.header-text {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.score-container {
+  background-color: #ffffff;
+  color: #223a5f;
+  border-radius: 10px;
+  width: 120px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.score-text {
+  font-family: 'Roboto';
+  font-size: 20px;
+  margin: 0;
+}
+
+.score-value {
+  font-family: 'Roboto';
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* --- Game Body Styles --- */
+.game-body-container {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* --- Playing View Styles --- */
+.playing-view-container {
+  width: 100%;
+}
+
+.choices-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding: 0;
+}
+
+.choice-item {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+/* This makes the third item take full width for the triangle layout */
+.choice-item:nth-child(3) {
+  width: 100%;
+}
+
+.choice-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.choice-image {
+  width: 150px;
+  height: 150px;
+}
+
+/* --- Results View Styles --- */
+.results-view-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.choices-container {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.player-choice-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.player-label {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.result-choice-image {
+  width: 150px;
+  height: 150px;
+}
+
+.result-message {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 30px;
+}
+
+.play-again-button {
+  background-color: #ffffff;
+  color: #223a5f;
+  font-family: 'Bree Serif', sans-serif;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  cursor: pointer;
+}
+
+/* --- Rules Popup Styles --- */
+.rules-button-container {
+  align-self: flex-end;
+}
+
+.rules-button {
+  background-color: #ffffff;
+  color: #223a5f;
+  font-family: 'Bree Serif', sans-serif;
+  border-radius: 8px;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.popup-content {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  width: 90% !important;
+  max-width: 600px;
+}
+
+.rules-popup-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.close-button {
+  align-self: flex-end;
+  background-color: #e2e8f0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rules-image {
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* --- Responsive Styles --- */
+@media screen and (max-width: 576px) {
+  .header-text {
+    font-size: 16px;
+  }
+  .score-container {
+    width: 100px;
+  }
+  .score-text {
+    font-size: 16px;
+  }
+  .score-value {
+    font-size: 24px;
+  }
+  .choice-image,
+  .result-choice-image {
+    width: 100px;
+    height: 100px;
+  }
+}
